@@ -9,4 +9,4 @@ xuan，这是 king 为你构建的 agent+harness。
 - [skill-evolution](.agents/skills/skill-evolution/SKILL.md) 把实际反馈转化为可比较、可审批和可回退的 skill 修订。
 - [离线检索用例](evals/literature-search.md) 提供候选评估所需的输入和评分标准。
 
-首版提供 Codex 项目指令和两个 skill。正式检索范围、数据库、全文获取方式、交付频率和任何自动任务均待 xuan 确认。工作方式见 [Codex 项目指令](https://learn.chatgpt.com/docs/agent-configuration/agents-md) 和 [Codex skills](https://learn.chatgpt.com/docs/build-skills)。
+定时检索和推送可以在不同日期或时段执行。Agent 会与 xuan 分别商定两项计划和时区，确认推送位置，并在检索试跑和计划获批后设置任务。正式检索范围、数据库和全文获取方式也由 xuan 确认。工作方式见 [Codex 项目指令](https://learn.chatgpt.com/docs/agent-configuration/agents-md) 和 [Codex skills](https://learn.chatgpt.com/docs/build-skills)。
