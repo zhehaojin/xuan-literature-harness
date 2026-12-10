@@ -2,7 +2,7 @@
 
 xuan，这是 king 为你构建的 agent+harness。
 
-用 Codex 打开仓库根目录，发送「xuan 在这里，开始配置我的文献检索 agent」。Agent 会先与你确认希望追踪的研究问题、关键词和筛选范围，再逐项确认检索来源、试跑结果和后续用法。
+从这个仓库创建自己的 Codex 项目。使用本地项目时，先克隆仓库，再用 Codex 打开仓库根目录。在新项目的聊天中发送「我是 xuan，请帮我配置文献检索 agent」。Agent 会在这个新项目里与你逐步确认研究范围、来源、试跑结果、检索时间和推送方式。
 
 - [AGENTS.md](AGENTS.md) 约定称呼、逐阶段确认和项目记录。
 - [literature-search](.agents/skills/literature-search/SKILL.md) 定义发现、筛选、去重和来源核查的流程。
