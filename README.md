@@ -8,6 +8,8 @@ xuan，这是 king 为你构建的 agent+harness。
 
 用这个仓库创建自己的 Codex 项目后，在新项目的聊天中发送「我是 xuan，请帮我开始找论文」。助手会先听你想了解什么，再分几次与你聊清楚去哪儿找、怎样挑选，以及什么时候给你发结果。
 
+想加功能时，直接说你希望它帮你做什么。助手会和你聊清楚用法，先去 GitHub 看有没有现成的做法，讲清楚它能帮到哪一步，等你同意后再动手。
+
 - [AGENTS.md](AGENTS.md) 约定称呼、逐阶段确认和项目记录。
 - [literature-search](.agents/skills/literature-search/SKILL.md) 定义发现、筛选、去重和来源核查的流程。
 - [skill-evolution](.agents/skills/skill-evolution/SKILL.md) 把实际反馈转化为可比较、可审批和可回退的 skill 修订。
